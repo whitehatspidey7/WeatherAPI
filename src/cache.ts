@@ -12,6 +12,7 @@ const connectRedis = async() =>{
 
 const getCache = async() =>{
 
+    
     redis_client.on()
 }
 
